@@ -16,9 +16,9 @@ import java.util.Scanner;
  */
 
 public class Library{
-    private List<Book> books;
+    private List<Book> Book;
     public Library() { 
-        books = new ArrayList<>();
+        Book = new ArrayList<>();
     } 
 
 }

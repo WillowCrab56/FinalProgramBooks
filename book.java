@@ -15,9 +15,17 @@ public class Book {
     private int id;
     private List<String> keywords;
 
+/**
+ * Basic constructor, makes a blank book with all of its categories.
+ * 
+ */
 
-
-
+public Book() {
+        this.title = "";
+        this.author = "";
+        this.id = 0;
+        this.keywords = new ArrayList<>();
+    }
 
 
 }
