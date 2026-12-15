@@ -9,7 +9,7 @@ import java.util.List;
  *
  * @date 12/14/2026
  */
-public class Book {
+public class books {
     private String title;
     private String author;
     private int id;
@@ -20,7 +20,7 @@ public class Book {
  * 
  */
 
-public Book() {
+public books() {
         this.title = "";
         this.author = "";
         this.id = 0;
