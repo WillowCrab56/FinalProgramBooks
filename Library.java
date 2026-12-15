@@ -21,4 +21,19 @@ public class Library{
         Book = new ArrayList<>();
     } 
 
+    /**
+     * Loading books from a given file.
+     * @param filename File
+     * 
+     */
+
+        public void loadBooks(String filename) throws FileNotFoundException {
+
+            Book.clear();
+            
+        }
+
+
+
+
 }
